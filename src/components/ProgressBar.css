@@ -1,0 +1,31 @@
+/* Progress Bar */
+.progress-bar-wrap {
+  position: relative;
+  height: 3px;
+  background: var(--bg-tertiary);
+  flex-shrink: 0;
+  z-index: 99;
+  overflow: visible;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent) 0%, #8b5cf6 100%);
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 0 2px 2px 0;
+}
+
+.progress-bar-label {
+  position: absolute;
+  right: 0;
+  top: 4px;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  font-weight: 600;
+  line-height: 1.4;
+  pointer-events: none;
+}
